@@ -2,6 +2,18 @@
 
 **Goal:** turn 5 V into about 3.3 V with two resistors. This is how a 5 V signal gets knocked down for a 3.3 V microcontroller pin, and it's the circuit you'll see inside almost everything else.
 
+## Formulas for this exercise
+
+```
+Ohm's law        I = V / R        V = I x R
+Series total     R = R1 + R2
+Divider          V_out = V_in x R2 / (R1 + R2)     R2 = the one touching ground
+Check            drop R1 + drop R2 = V_in
+Power            P = I x I x R    (or V x I)
+Parallel (2)     R = (R1 x R2) / (R1 + R2)         for the load step
+Units            1k = 1,000 ohms     A x 1,000 = mA
+```
+
 ## Reading the schematic
 
 Open `divider.asc` in LTspice.

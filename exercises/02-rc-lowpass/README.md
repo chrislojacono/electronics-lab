@@ -2,6 +2,20 @@
 
 **Goal:** see how a capacitor behaves over time and across frequency. One resistor and one capacitor make a filter that passes slow signals and blocks fast ones. It shows up in button debouncing, smoothing PWM into an analog voltage, and cleaning noise off a sensor line.
 
+## Formulas for this exercise
+
+```
+Time constant    tau = R x C                       ohms x farads = seconds
+Charging         1 tau = 63%, 2 tau = 86%, 3 tau = 95%, 5 tau = 99% (full)
+Gap rule         each tau closes 63% of the gap between out and the input
+Cutoff           fc = 1 / (2 x pi x R x C)         pi = 3.1416
+At fc            out = 70.7% of in = -3 dB, phase -45 degrees
+Above fc         10x the frequency = -20 dB (one tenth the voltage)
+Decibels         dB = 20 x log10(V_out / V_in)
+Units            1k = 1,000     1u = 0.000001     1n = 0.000000001
+                 s x 1,000 = ms     s x 1,000,000 = us
+```
+
 ## Reading the schematic
 
 Open `rc-lowpass.asc`.

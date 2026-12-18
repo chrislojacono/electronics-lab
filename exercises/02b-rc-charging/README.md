@@ -2,13 +2,14 @@
 
 Input 10 V, R = 2k, C = 1u. The capacitor starts empty (out = 0 V).
 
-## The rule
+## Formulas for this exercise
 
 ```
-tau      = R x C
-gap      = input - out (from the step before)
-fill     = 0.63 x gap
-new out  = out + fill        repeat once for every tau
+Time constant    tau = R x C                       ohms x farads = seconds
+Gap              gap = input - out (from the step before)
+Fill             fill = 0.63 x gap
+New out          out = out + fill                  repeat once for every tau
+Units            1k = 1,000     1u = 0.000001     s x 1,000 = ms
 ```
 
 ## Work it out

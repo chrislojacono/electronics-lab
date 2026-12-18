@@ -2,6 +2,21 @@
 
 Practice for exercise 1: the same method with one more step on the staircase.
 
+## Formulas for this exercise
+
+```
+Series total     R = R1 + R2 + R3
+Current          I = V / R_total                   same through every resistor
+Drop             V = I x R                         use I in amps
+Node voltage     start at the top, subtract each drop on the way down
+Check            all drops add up to the battery voltage
+Power            P = V x I                         drop x current
+Problem 2        V_out / V_in = R2 / (R1 + R2)     same fraction on both sides
+Units            1k = 1,000 ohms     A x 1,000 = mA
+```
+
+## The circuit
+
 ```
 12 V ── R1 (1k) ── a ── R2 (2k) ── b ── R3 (3k) ── ground
 ```
