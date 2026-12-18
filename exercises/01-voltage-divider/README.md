@@ -84,7 +84,7 @@ You'll see `I(R1)` as **-1.667 mA**. The minus sign only says which way R1 was d
 Predict each answer before you run it.
 
 1. **Change R2 to 4.7k.** (Right-click R2, type the new value.) Formula says `5 × 4.7 / 5.7 = 4.12 V`.
-2. **Add a load.** Put a 2k resistor from `out` to ground (press `R` to place it, `F3` to wire it). This stands in for whatever you'd plug into the divider. Now R2 and the load are **in parallel**:
+2. **Add a load.** Put a 2k resistor from `out` to ground (press `R` to place it, `W` to wire it). This stands in for whatever you'd plug into the divider. Now R2 and the load are **in parallel**:
 
    ```
    R_parallel = (R2 × RL) / (R2 + RL) = (2k × 2k) / 4k = 1 kΩ

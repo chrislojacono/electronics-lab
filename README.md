@@ -76,9 +76,5 @@ Use `UniversalOpAmp2` (Component library, OpAmps folder) on +/-12 V.
 ## Bench kit (when you're ready to build)
 A solderless breadboard, jumper wires, a 5 V or 9 V supply (a USB breadboard supply works), a digital multimeter, and an assortment of resistors, capacitors, LEDs, 2N3904 transistors, 1N4007 diodes, a few op-amps and a 555. An inexpensive oscilloscope becomes worth it around exercise 4.
 
-## LTspice cheat sheet
-- `R` resistor, `C` capacitor, `L` inductor, `D` diode, `G` ground, `F2` component library, `F3` draw wire, `F4` net label.
-- Values: `k` = 1000, `Meg` = 1,000,000, `m` = 0.001, `u` = micro, `n` = nano, `p` = pico. `1M` is one milli-ohm, so write `1Meg` for a megaohm.
-- Click a wire after a run to plot its voltage; click a part to plot its current. Alt+click a part to plot its power.
-- Right-click a directive and choose "Comment" or "SPICE directive" to switch analyses on and off. Only one analysis runs at a time.
-- `.op` shows DC voltages and currents. `.tran` shows signals over time. `.ac` shows gain and phase against frequency. `.dc` sweeps a source.
+## Cheat sheet
+Formulas, units, schematic symbols, LTspice keys and multimeter basics: [CHEATSHEET.md](CHEATSHEET.md).
