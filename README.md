@@ -17,6 +17,7 @@ A row is done when all three numbers agree within a few percent, or you can expl
 | # | Exercise | What it teaches | Calc | Sim | Built | Notes |
 |---|----------|-----------------|:----:|:---:|:-----:|-------|
 | 1 | [Voltage divider](exercises/01-voltage-divider/) | Ohm's law, series circuits, loading | [ ] | [ ] | [ ] | |
+| 1b | [Three resistors](exercises/01b-three-resistors/) | Same method, more steps; working backwards | [x] | [ ] | [ ] | |
 | 2 | [RC low-pass filter](exercises/02-rc-lowpass/) | Capacitors, time constant, cutoff frequency | [ ] | [ ] | [ ] | |
 | 3 | LED current limit | Diode forward drop, choosing a resistor | [ ] | [ ] | [ ] | |
 | 4 | RC high-pass / coupling cap | Blocking DC, passing AC | [ ] | [ ] | [ ] | |
