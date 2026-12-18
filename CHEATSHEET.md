@@ -153,6 +153,7 @@ Four-band resistor: digit, digit, number of zeros, tolerance. Brown-black-red-go
 | Draw a wire | `W`, click to start, click to end |
 | Name a wire (net label) | `N` |
 | Add a directive (.op, .tran...) | `.` (period key) |
+| Add a text comment (like `My calc:`) | `T`; right-click it later to edit |
 | Rotate / mirror while placing | `Ctrl+R` / `Ctrl+E` |
 | Move / delete | `M` / `Delete`, then click the part |
 | Stop the current tool | `Esc` or right-click |

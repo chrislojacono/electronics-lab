@@ -4,22 +4,22 @@ Learning to read schematics, simulate circuits in LTspice, and then build, test 
 
 ## How each exercise works
 
-1. **Calculate first.** Work the numbers by hand (or in a notes file) before you open LTspice. This is the part that teaches you.
+1. **Calculate first.** Work the numbers out on paper before you open LTspice. This is the part that teaches you.
 2. **Simulate.** Open the `.asc` (or draw it yourself from exercise 3 on), run it, and compare with your numbers.
 3. **Break it on purpose.** Change one value, predict what happens, run it again. This is how you learn to troubleshoot.
 4. **Build it** (when you have parts). Measure with a multimeter and compare against the sim.
-5. **Write down results** in the "My results" table at the bottom of the exercise's `README.md`: calculated, simulated, measured, and anything that surprised you.
+5. **Write down your answers** on the `My calc:` comment in the schematic (right-click it to edit). Real measurements from a breadboard go there too.
 
-A row is done when all three numbers agree within a few percent, or you can explain why they don't.
+An exercise is done when your numbers and the simulation agree within a few percent, or you can explain why they don't. Tick its boxes in the table below.
 
 ## Progress
 
 | # | Exercise | What it teaches | Calc | Sim | Built | Notes |
 |---|----------|-----------------|:----:|:---:|:-----:|-------|
-| 1 | [Voltage divider](exercises/01-voltage-divider/) | Ohm's law, series circuits, loading | [ ] | [ ] | [ ] | |
+| 1 | [Voltage divider](exercises/01-voltage-divider/) | Ohm's law, series circuits, loading | [x] | [x] | [ ] | |
 | 1b | [Three resistors](exercises/01b-three-resistors/) | Same method, more steps; working backwards | [x] | [ ] | [ ] | |
 | 2 | [RC low-pass filter](exercises/02-rc-lowpass/) | Capacitors, time constant, cutoff frequency | [ ] | [ ] | [ ] | |
-| 2b | [Capacitor charging](exercises/02b-rc-charging/) | Time constant, step by step | [ ] | [ ] | [ ] | |
+| 2b | [Capacitor charging](exercises/02b-rc-charging/) | Time constant, step by step | [x] | [ ] | [ ] | |
 | 3 | LED current limit | Diode forward drop, choosing a resistor | [ ] | [ ] | [ ] | |
 | 4 | RC high-pass / coupling cap | Blocking DC, passing AC | [ ] | [ ] | [ ] | |
 | 5 | Rectifier and smoothing cap | AC to DC, ripple | [ ] | [ ] | [ ] | |
@@ -31,7 +31,7 @@ A row is done when all three numbers agree within a few percent, or you can expl
 
 ## Exercises 3 to 10
 
-Exercises 1 and 2 have finished schematics and walkthroughs. From 3 on, draw the schematic yourself: make a folder `exercises/NN-name/`, save your `.asc` there, and add a `README.md` with your calculations and a results table like the one in exercise 1. The target numbers below let you check your work.
+Exercises 1 and 2 have finished schematics and walkthroughs. From 3 on, draw the schematic yourself: make a folder `exercises/NN-name/`, save your `.asc` there, and add a comment for your answers: press T in LTspice and type `My calc:` followed by your numbers. The target numbers below let you check your work.
 
 ### 3. LED current limit
 5 V supply, a resistor, and a red LED (`QTLP690C` in LTspice: place a `diode`, right-click, Pick New Diode). Pick R so the LED runs at about 10 mA.

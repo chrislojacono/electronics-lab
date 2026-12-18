@@ -126,13 +126,6 @@ Electrolytic capacitors (the can-shaped ones above about 1 µF) are polarized: t
 
 With an oscilloscope and function generator, build the original 1k / 100n circuit, feed a 1 kHz sine, and sweep the frequency up until the output amplitude reaches 70% of the input. That's your measured fc.
 
-## My results
+## Your answers
 
-| Quantity | Calculated | Simulated | Measured | Notes |
-|----------|-----------|-----------|----------|-------|
-| τ | 100 µs | | | |
-| fc | 1592 Hz | | | |
-| τ with C = 1 µF | | | | |
-| Average out at 50 kHz | | | | |
-
-What surprised me:
+Work it out on paper first. Then in LTspice, right-click the `My calc:` comment under the directives and type your answers there, so they stay with the circuit. Compare with the simulation, and if a number is off, find the step where it went wrong.

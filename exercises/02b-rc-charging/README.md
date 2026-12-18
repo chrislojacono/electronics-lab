@@ -6,33 +6,21 @@ Input 10 V, R = 2k, C = 1u. The capacitor starts empty (out = 0 V).
 
 ```
 tau      = R x C
-gap      = input - out
+gap      = input - out (from the step before)
 fill     = 0.63 x gap
 new out  = out + fill        repeat once for every tau
 ```
 
-## Fill this in first (on paper or right here)
+## Work it out
 
-**tau = R x C =** ________ x ________ = ________ seconds = ________ ms
+On paper, find:
+1. tau, in seconds and in ms
+2. out at 1 tau, 2 tau and 3 tau, using the rule one step at a time
 
-| Time | Gap (input - out) | Fill (0.63 x gap) | out |
-|---|---|---|---|
-| 0 | - | - | 0 V |
-| 1 tau = ____ ms | | | |
-| 2 tau = ____ ms | | | |
-| 3 tau = ____ ms | | | |
+Then in LTspice, right-click the `My calc:` comment and type your answers there.
 
-## Then check it in LTspice
+## Check it
 
-Open `rc-charging.asc` and press Alt+R.
+Open `rc-charging.asc` and press Alt+R, then Ctrl+L. The `out_1tau`, `out_2tau` and `out_3tau` lines are LTspice's answers. They come out a little higher than the 0.63 rule gives, because the exact figure is 63.2%.
 
-- **Quick check:** press Ctrl+L. The `out_1tau`, `out_2tau` and `out_3tau` lines are LTspice's answers for each row. Only look after you've filled in the table.
-- **By eye:** click the `out` wire to plot it, click the `V(out)` label at the top of the plot to get a cursor, and drag it to each time.
-
-| Time | My answer | LTspice | Match? |
-|---|---|---|---|
-| 1 tau | | | |
-| 2 tau | | | |
-| 3 tau | | | |
-
-If a row is off, check the gap first: it's always input minus the *previous* out.
+If a step is off, check the gap first: it's always the input minus the out from the step before.

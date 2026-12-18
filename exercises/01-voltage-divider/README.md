@@ -100,13 +100,6 @@ Predict each answer before you run it.
 2. Build it on a breadboard and measure `out` to ground in DC volts mode.
 3. Recalculate with your measured resistor values and see if that closes the gap. With 5% parts, `out` could land anywhere from about 3.22 V to 3.44 V and still be "correct".
 
-## My results
+## Your answers
 
-| Quantity | Calculated | Simulated | Measured | Notes |
-|----------|-----------|-----------|----------|-------|
-| V(out), no load | 3.333 V | | | |
-| Current | 1.667 mA | | | |
-| V(out), R2 = 4.7k | | | | |
-| V(out), 2k load | | | | |
-
-What surprised me:
+Work it out on paper first. Then in LTspice, right-click the `My calc:` comment under the directives and type your answers there, so they stay with the circuit. Compare with the simulation, and if a number is off, find the step where it went wrong.

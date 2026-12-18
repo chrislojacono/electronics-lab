@@ -20,13 +20,6 @@ Open `three-resistors.asc` and press Alt+R. The `.op` results list `V(a)`, `V(b)
 
 You have a 9 V battery and R2 (the bottom resistor of a two-resistor divider) is 10k. You want `out` to read 3 V. What should R1 be? Build it and check.
 
-## My results
+## Your answers
 
-| Quantity | Calculated | Simulated | Notes |
-|---|---|---|---|
-| Total resistance | 6k | | |
-| Current | 2 mA | | |
-| Drops R1 / R2 / R3 | 2 V / 4 V / 6 V | | |
-| V(a) / V(b) | | | |
-| Warmest resistor | R3 (3k) | | |
-| Problem 2: R1 | | | |
+Work it out on paper first. Then in LTspice, right-click the `My calc:` comment under the directives and type your answers there, so they stay with the circuit. Compare with the simulation, and if a number is off, find the step where it went wrong.
