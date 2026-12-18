@@ -1,0 +1,8 @@
+*.raw
+*.log
+*.net
+*.op.raw
+*.plt
+*.fft
+*.tmp
+*.db
